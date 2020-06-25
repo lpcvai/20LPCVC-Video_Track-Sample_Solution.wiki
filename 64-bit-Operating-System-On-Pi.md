@@ -48,6 +48,8 @@ curl -LJO https://github.com/lpcvai/20LPCVC-Video_Track-Sample_Solution/raw/mast
 pip install torch-1.6.0a0%2B503be4e-cp38-cp38-linux_aarch64.whl
 ```
 
+More recent PyTorch builds that the one used by our sample solution were released by Facebook directly. They are built daily and can be downloaded [here](https://status.openlabtesting.org/builds/builds?project=pytorch%2Fpytorch&job_name=pytorch-arm64-build-daily-master-py38).
+
 ## (Optional) Cross-compiling use DISTCC -- Thanks for help from [David Reiss](https://gist.github.com/dreiss)@Facebook
 
 Since some packages on Linux does not have native aarch64/arm64 support (e.g., Pytorch and TorchVision), which means you have to build yourself. For pytorch builds on pi may take about 20+ hours, but with distcc cross-compiling with 10 threads CPU it takes less than 60 minutes. 
