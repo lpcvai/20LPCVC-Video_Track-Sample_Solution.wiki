@@ -48,7 +48,7 @@ curl -LJO https://github.com/lpcvai/20LPCVC-Video_Track-Sample_Solution/raw/mast
 pip install torch-1.6.0a0%2B503be4e-cp38-cp38-linux_aarch64.whl
 ```
 
-More recent PyTorch builds that the one used by our sample solution were released by Facebook directly. They are built daily and can be downloaded [here](https://status.openlabtesting.org/builds/builds?project=pytorch%2Fpytorch&job_name=pytorch-arm64-build-daily-master-py38).
+More recent PyTorch builds that the one used by our sample solution are made by OpenLab. They are built daily and can be downloaded [here](https://status.openlabtesting.org/builds/builds?project=pytorch%2Fpytorch&job_name=pytorch-arm64-build-daily-master-py38).
 
 ## (Optional) Cross-compiling use DISTCC -- Thanks for help from [David Reiss](https://gist.github.com/dreiss)@Facebook
 
